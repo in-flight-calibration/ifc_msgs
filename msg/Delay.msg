@@ -4,5 +4,5 @@ std_msgs/Header header
 
 ifc_msgs/Status status # validity of the delay estimate
 
-int64 delay # [ns] estimated delay
-int64 delay_sd # [ns] standard deviation of the estimated delay
+float64 delay # [ns] estimated delay, NaN when invalid
+float64 delay_sd # [ns] standard deviation of the estimated delay, NaN when invalid
