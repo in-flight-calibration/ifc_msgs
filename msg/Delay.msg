@@ -2,7 +2,7 @@
 
 std_msgs/Header header
 
-bool valid #  indicates if the delay estimate is valid
+ifc_msgs/Status status # validity of the delay estimate
 
 int64 delay # [ns] estimated delay
 int64 delay_sd # [ns] standard deviation of the estimated delay
