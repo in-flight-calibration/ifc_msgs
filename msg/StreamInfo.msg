@@ -2,7 +2,8 @@
 
 std_msgs/Header header
 
-builtin_interfaces/Time image_timestamp # timestamp of the source image
+builtin_interfaces/Time image_timestamp         # timestamp of the source image
+builtin_interfaces/Time regularized_timestamp   # image_timestamp fitted to the periodic frame clock
 
 uint32[2] size # [px] image width, height
 
