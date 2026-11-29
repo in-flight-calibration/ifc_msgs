@@ -8,6 +8,7 @@ uint8 STAGE_INITIAL_INVALID     = 0
 uint8 STAGE_INITIAL_GUESS       = 1
 uint8 STAGE_ROUGH_ESTIMATION    = 2
 uint8 STAGE_FINE_ESTIMATION     = 3
+uint8 STAGE_GROUNDTRUTH         = 4
 
 uint8 stage
 
